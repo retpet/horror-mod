@@ -1,0 +1,48 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "m": "horrorprops:blocks/metal",
+  "f": "horrorprops:blocks/meter_face",
+  "particle": "horrorprops:blocks/metal"
+ },
+ "elements": [
+  {
+   "from": [
+    3,
+    2,
+    12
+   ],
+   "to": [
+    13,
+    15,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#m"
+    },
+    "up": {
+     "texture": "#m"
+    },
+    "north": {
+     "texture": "#f",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#m"
+    },
+    "east": {
+     "texture": "#m"
+    },
+    "west": {
+     "texture": "#m"
+    }
+   }
+  }
+ ]
+}
