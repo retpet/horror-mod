@@ -159,7 +159,7 @@ public class Things {
         ringAt = pos;
         ringWorld = caller.world;
         ringUntil = caller.world.getTotalWorldTime() + 600;
-        for (EntityPlayerMP p : caller.server.getPlayerList().getPlayers()) {
+        for (EntityPlayerMP p : caller.getServer().getPlayerList().getPlayers()) {
             PropBlock.say(p, "Дзвонить домофон! Візьми слухавку телефону.");
             p.world.playSound(null, p.getPosition(), SoundEvents.BLOCK_NOTE_BELL, SoundCategory.BLOCKS, 1F, 1F);
         }
