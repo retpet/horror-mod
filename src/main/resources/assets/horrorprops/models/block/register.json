@@ -1,0 +1,81 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "m": "horrorprops:blocks/metal",
+  "f": "horrorprops:blocks/register_face",
+  "b": "horrorprops:blocks/black",
+  "particle": "horrorprops:blocks/metal"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0,
+    3
+   ],
+   "to": [
+    14,
+    4,
+    13
+   ],
+   "faces": {
+    "down": {
+     "texture": "#b"
+    },
+    "up": {
+     "texture": "#b"
+    },
+    "north": {
+     "texture": "#b"
+    },
+    "south": {
+     "texture": "#b"
+    },
+    "east": {
+     "texture": "#b"
+    },
+    "west": {
+     "texture": "#b"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    4,
+    5
+   ],
+   "to": [
+    13,
+    9,
+    13
+   ],
+   "faces": {
+    "down": {
+     "texture": "#m"
+    },
+    "up": {
+     "texture": "#m"
+    },
+    "north": {
+     "texture": "#f",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#m"
+    },
+    "east": {
+     "texture": "#m"
+    },
+    "west": {
+     "texture": "#m"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "parent": "block/door_bottom_rh",
+ "textures": {
+  "bottom": "horrorprops:blocks/flat_door_bottom",
+  "top": "horrorprops:blocks/flat_door_top"
+ }
+}
