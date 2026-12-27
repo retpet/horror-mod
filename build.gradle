@@ -1,4 +1,3 @@
-compileJava.options.encoding = 'UTF-8'
 buildscript {
     repositories {
         maven { url = 'https://maven.minecraftforge.net/' }
@@ -125,3 +124,4 @@ sourceSets.each {
     it.output.resourcesDir = dir
     it.java.outputDir = dir
 }
+compileJava.options.encoding = 'UTF-8'
