@@ -1,0 +1,9 @@
+itemGroup.horrorprops=Flat 13
+item.horrorprops.key.name=Key
+tile.horrorprops.clock.name=Clock
+tile.horrorprops.phone.name=Phone
+tile.horrorprops.meter.name=Meter
+tile.horrorprops.rug.name=Rug
+tile.horrorprops.photo.name=Photo
+tile.horrorprops.keypad.name=Code lock
+tile.horrorprops.keylock.name=Key lock
